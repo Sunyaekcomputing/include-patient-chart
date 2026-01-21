@@ -15,6 +15,8 @@ export interface VitalsTableRow extends PatientVitalsAndBiometrics {
   temperatureRenderInterpretation?: ObservationInterpretation;
   respiratoryRateRender: React.ReactNode;
   respiratoryRateRenderInterpretation?: ObservationInterpretation;
+  visitLabel?: string;
+  visitOrder?: number;
 }
 
 export interface VitalsTableHeader {
@@ -29,5 +31,6 @@ export interface VitalsTableHeader {
   header: string | React.ReactNode;
   isSortable?: boolean;
   style?: React.CSSProperties;
-  sortFunc: (valueA: VitalsTableRow, valueB: VitalsTableRow) => number;
+  sortFunc?: (valueA: VitalsTableRow, valueB: VitalsTableRow) => number;
+
 }
